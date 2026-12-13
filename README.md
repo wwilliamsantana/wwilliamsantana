@@ -1,30 +1,27 @@
-### Olá meu nome é William Santana!
+# Olá, sou o William Santana! 👋
 
-Formado em Engenharia de Software, com foco em desenvolvimento web, criação de interfaces e aprimoramento contínuo de habilidades técnicas.
+**Software Developer**
 
-<br>
+Sou desenvolvedor formado em Engenharia de Software, com experiência na criação de interfaces, desenvolvimento de aplicações, integração de sistemas e soluções em nuvem.
 
-### Tecnologias
+Também trabalho com inteligência artificial, explorando novas formas de automatizar processos, otimizar tarefas e desenvolver soluções inteligentes.
 
-**Front-end:** React, Next.js, JavaScript, TypeScript, HTML5, CSS3
+Tenho interesse por design, arquitetura de software e novas tecnologias, buscando sempre aprimorar minhas habilidades e construir soluções que proporcionem boas experiências.
 
-**Back-end:** Python, Java, APIs REST
+### Tecnologias e ferramentas
 
-**Estilização:** Tailwind CSS, Stitches, Styled Components, Bootstrap
+| Categoria | Tecnologias |
+|---|---|
+| **Linguagens** | TypeScript, JavaScript, Python, Java |
+| **Front-end** | React, Next.js, HTML5, CSS3 |
+| **Estilização** | Tailwind CSS, Stitches, Styled Components, Bootstrap |
+| **Back-end** | APIs REST |
+| **Cloud** | AWS Lambda, API Gateway, DynamoDB, S3, CloudWatch, SSM |
+| **Banco de dados** | PostgreSQL, MySQL, DynamoDB |
+| **Ferramentas** | Git, GitHub, Bitbucket, Jenkins, CI/CD |
+| **Metodologias** | Scrum, Kanban |
 
-**Cloud:** AWS (Lambda, API Gateway, DynamoDB, S3, CloudWatch, SSM Parameter Store)
 
-**Banco de dados:** PostgreSQL, MySQL, DynamoDB
+### Vamos conversar?
 
-**Ferramentas:** Git, GitHub, Bitbucket, Jenkins, CI/CD
-
-**Metodologias ágeis:** Scrum, Kanban
-
-
-  ##
-  
-  <div> 
-    <a href="https://instagram.com/wwilliamsantana" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/wwilliamsantana" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  </div>
-
+[Portfólio](https://williamsantana.vercel.app) · [LinkedIn](https://www.linkedin.com/in/wwilliamsantana) · [E-mail](mailto:euwilliamsantana@gmail.com)
